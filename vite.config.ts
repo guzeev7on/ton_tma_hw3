@@ -5,7 +5,7 @@ import tsconfigPaths from 'vite-tsconfig-paths';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/tma-reactjs-template/',
+  base: '/ton_tma_hw3/',
   css: {
     preprocessorOptions: {
       scss: {
